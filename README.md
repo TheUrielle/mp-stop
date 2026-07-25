@@ -37,5 +37,5 @@ systemctl --user enable mp-stop service
 ```
 
 ## Future updates
-> Making the code more compatible with wallpaper changers
-> Maybe adding other WM/DE support
+- Making the code more compatible with wallpaper changers
+- Maybe adding other WM/DE support
