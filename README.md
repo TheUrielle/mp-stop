@@ -34,6 +34,8 @@ $HOME/.config/mp-stop/wallpapers.conf
 systemctl --user start mp-stop service
 systemctl --user enable mp-stop service
 # Disabling
+systemctl --user stop mp-stop service
+systemctl --user disable mp-stop service
 ```
 
 ## Future updates
