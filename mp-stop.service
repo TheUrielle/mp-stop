@@ -1,0 +1,12 @@
+[Unit]
+Description=Pause MPV when windows go fullscreen
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/mp-stop.sh
+Restart=always
+
+[Install]
+WantedBy=graphical-session.target
