@@ -11,6 +11,6 @@ starting the service doesnt require root (sudo) privilages.
 ## Dependencies
 For Arch Linux:
 ```
-sudo pacman -Sy hyprland mpv ffmpeg mpvpaper
+sudo pacman -Sy hyprland mpvpaper socat
 ```
 ## Installation
